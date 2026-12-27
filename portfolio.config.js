@@ -6,7 +6,12 @@ window.PORTFOLIO = {
   accent: '#ff8a2b', portrait: 'portrait.svg', portraitAlt: 'Illustration of an edited page with a pen and a search bar',
   links: {linkedin: 'https://www.linkedin.com/in/neelum-maroof-seo'},
   resume: '',
-  about: 'I write finance content for a UK firm of Chartered Certified Accountants. I turn audit, tax and FCA rules into plain English, and I check every figure against official sources.',
+  about: 'Your customers have questions. I plan and write the pages that answer them clearly and help them find you on Google.',
+  aboutMore: [
+    'I am an SEO content writer and strategist with 5+ years of experience in finance, tech, insurance, healthcare and e-commerce. I start with what people search for, find what a page is missing, then write content that fills the gap.',
+    'Today I write for MMBA Accountants, a UK firm of Chartered Certified Accountants, where I turn audit, tax and FCA rules into plain English. Earlier, my SEO work at AMD Marketing Solutions helped grow organic traffic by 30% and raise Domain Rating from 14 to 30.',
+    'I also hold an MPhil in Computer Science and have a published research paper, so I am comfortable with data, technical subjects and careful fact-checking.'
+  ],
   services: [
     {title: 'SEO Content & Web Copy', detail: 'Blogs, articles, service pages and FAQs for B2B and B2C readers, including audit, tax and FCA topics checked against official sources.'},
     {title: 'Content Strategy', detail: 'Semantic briefs, query fan-out research, topic clusters, content gap research and editorial calendars.'},
@@ -37,13 +42,14 @@ window.PORTFOLIO = {
       pagesTitle: 'What I wrote', pages: [{label: 'Homepage', note: 'New hero, service cards, sector cards and 8 FAQs.'}, {label: 'Services page', note: 'Six service groups, each with a “Who it suits” line and links, plus 6 FAQs.'}, {label: 'Sectors page', note: 'Six sector cards that name the relevant regulator, plus 5 FAQs.'}]}
   ],
   skills: ['SEO Copywriting', 'Content Strategy', 'Semantic SEO', 'Query Fan-Out Research', 'AEO / GEO', 'Fact-Checking'],
+  tools: ['Ahrefs', 'SEMrush', 'Surfer SEO', 'Google Search Console', 'Google Analytics 4', 'Screaming Frog', 'WordPress', 'Grammarly', 'Canva', 'Photoshop'],
   toolkit: [
-    {group: 'WRITING', title: 'Content & Copywriting', detail: 'Website content, blogs, calls to action, editing and proofreading.'},
-    {group: 'WRITING', title: 'Finance Content', detail: 'Plain-English audit, tax and compliance content with careful fact-checking.'},
+    {group: 'WRITING', title: 'Content & Copywriting', detail: 'Website content, blogs, editing and proofreading, including plain-English finance and tax content.'},
     {group: 'SEO', title: 'Semantic SEO', detail: 'Keyword research, topic clusters, internal links and search intent.'},
     {group: 'AI SEARCH', title: 'AEO, GEO & Query Fan-Out', detail: 'Content structured to answer related questions in AI search.'},
     {group: 'RESEARCH TOOLS', title: 'Ahrefs, SEMrush & Surfer SEO', detail: 'Competitor analysis, content gaps and draft optimization.'},
-    {group: 'TRACKING & PUBLISHING', title: 'GA4, Search Console & WordPress', detail: 'Performance tracking and publishing, plus Screaming Frog for audits.'}
+    {group: 'TRACKING & PUBLISHING', title: 'GA4, Search Console & WordPress', detail: 'Performance tracking and publishing, plus Screaming Frog for audits.'},
+    {group: 'DESIGN SUPPORT', title: 'Canva & Photoshop', detail: 'When content needs a visual, I can create simple infographics, blog images and checklists.'}
   ],
   journey: [
     {title: 'WasilaTech', period: 'FEB 2021 – MAY 2022', detail: 'SEO Executive. Wrote and optimized content for tech and blogging websites, built backlinks through outreach, ran technical audits and prepared SEO reports.'},
@@ -52,13 +58,12 @@ window.PORTFOLIO = {
     {title: 'MMBA Accountants', period: 'SEP 2026 – PRESENT', detail: 'Content Writer, Finance. Plans, researches and writes web content for a UK firm of Chartered Certified Accountants and registered auditors.'}
   ],
   milestones: [
-    {organization: 'Waves in Random and Complex Media · Taylor & Francis', title: 'Published research', detail: 'Arrhythmia detection by extracting hybrid features based on refined Fuzzy entropy (FuzEn) approach and employing machine learning techniques.'},
-    {organization: 'BrightHR · CPD Certified · 2026', title: 'Workplace training', detail: 'Anti-bribery & Corruption and Cyber Security Best Practices.'},
-    {organization: 'Certification', title: 'Digital Marketing', detail: 'Certified in digital marketing.'}
+    {organization: 'Waves in Random and Complex Media · Taylor & Francis', title: 'Published research', detail: 'Arrhythmia detection by extracting hybrid features based on refined Fuzzy entropy (FuzEn) approach and employing machine learning techniques.', links: [{label: 'Read the paper', url: 'https://doi.org/10.1080/17455030.2018.1554926'}]},
+    {organization: 'BrightHR · CPD Certified · 2026', title: 'Workplace training', detail: 'Four short courses. Open a title to see the certificate.', links: [{label: 'Anti-bribery & Corruption', url: 'certificate-anti-bribery.jpg'}, {label: 'Cyber Security Best Practices', url: 'certificate-cyber-security.jpg'}, {label: 'Effective Communication', url: 'certificate-effective-communication.jpg'}, {label: 'Time Management', url: 'certificate-time-management.jpg'}]}
   ],
   education: [
     {school: 'University of Azad Jammu and Kashmir', degree: 'MPhil, Computer Science & IT', period: '2016 – 2018'},
     {school: 'University of Azad Jammu and Kashmir', degree: 'BSCS & IT, Computer Science', period: '2011 – 2015'}
   ],
-  credentials: [{title: 'Read the research paper', url: 'https://doi.org/10.1080/17455030.2018.1554926'}]
+  credentials: []
 };

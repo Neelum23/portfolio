@@ -24,6 +24,8 @@
   if(!(c.education||[]).length)$('education-list').append(make('p','Add your school, college or university in the customizer.'));
   (c.projects||[]).forEach(p=>{const article=make('article');article.append(make('h5',p.title),make('p',(p.stack||[]).join(', ')));$('resume-projects').append(article)});
   (c.skills||[]).forEach(skill=>{$('resume-skills').append(make('span',skill))});
+  (c.aboutMore||[]).forEach(t=>{$('about-more').append(make('p',t))});
+  (c.tools||[]).forEach(t=>{$('resume-tools').append(make('span',t))});
   (c.toolkit||[]).forEach(t=>{const card=make('article',undefined,'service-card');card.append(make('span',t.group,'eyebrow'),make('h3',t.title),make('p',t.detail));$('toolkit-grid').append(card)});
   $('contact-email').textContent=c.email||'';
 
@@ -37,7 +39,7 @@
   document.querySelectorAll('[data-rail]').forEach(b=>b.onclick=()=>$('project-rail').scrollBy({left:Number(b.dataset.rail)*$('project-rail').clientWidth*.75,behavior:reduced?'instant':'smooth'}));
   function season(i){const s=c.journey[i];if(!s)return;document.querySelectorAll('#journey-tabs button').forEach((b,n)=>{b.setAttribute('aria-selected',String(i===n));b.tabIndex=i===n?0:-1});$('journey-panel').replaceChildren(make('span',s.period,'eyebrow'),make('h3',s.title),make('p',s.detail));$('journey-panel').setAttribute('aria-labelledby','season-'+i)}
   (c.journey||[]).forEach((s,i)=>{const b=make('button','S'+String(i+1).padStart(2,'0')+' · '+s.title);b.id='season-'+i;b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-controls','journey-panel');b.onclick=()=>season(i);b.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const next=(i+(e.key==='ArrowRight'?1:-1)+c.journey.length)%c.journey.length;season(next);$('season-'+next).focus()}};$('journey-tabs').append(b)});season(0);
-  (c.milestones||[]).forEach(m=>{const a=make('article',undefined,'service-card');a.append(make('span',m.organization,'eyebrow'),make('h3',m.title),make('p',m.detail));$('milestone-grid').append(a)});
+  (c.milestones||[]).forEach(m=>{const a=make('article',undefined,'service-card');a.append(make('span',m.organization,'eyebrow'),make('h3',m.title),make('p',m.detail));if((m.links||[]).length){const n=make('div',undefined,'card-links');m.links.forEach(x=>{if(safeUrl(x.url))n.append(link(x.label+' ↗',x.url,''))});a.append(n)}$('milestone-grid').append(a)});
   (c.credentials||[]).forEach(m=>{if(safeUrl(m.url))$('credential-list').append(link(m.title+' ↗',m.url,''))});
   if(!(c.milestones||[]).length&&!(c.credentials||[]).length)$('moments').hidden=true;
   const contacts=[['WhatsApp',c.links?.whatsapp],['Email',c.email?'mailto:'+c.email:''],['Instagram',c.links?.instagram],['LinkedIn',c.links?.linkedin],['GitHub',c.links?.github]];contacts.forEach(([name,url])=>{if(safeUrl(url))$('contact-links').append(link(name+' ↗',url))});
